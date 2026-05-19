@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nabeel Baloch | Web & App Developer</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <span>Nabeel</span><span>Baloch</span>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h3>Web & App Developer</h3>
+            <h1>Hello, I'm <br><span class="name-highlight">Nabeel Baloch</span></h1>
+            <p>I build professional, high-performance websites and mobile applications. Transforming ideas into digital reality with code and creativity.</p>
+            <div class="cta-group">
+                <a href="#contact" class="btn btn-primary">Hire Me</a>
+                <a href="https://nabeelbaloch111.github.io/resume/" target="_blank" class="btn btn-outline">View Resume</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="img-wrapper">
+                <img src="https://z-cdn-media.chatglm.cn/files/de8c4466-18f3-4e14-85b2-f04cb03a76ec.jpeg?auth_key=1878912270-24b7415b2f174bf087491aaeeda9236e-0-d682c1fd14d8dc2a94f090c9f4624903" alt="Nabeel Baloch - Web Developer">
+            </div>
+        </div>
+    </section>
+    <section id="skills">
+        <div class="skills-container">
+            <div class="section-title">
+                <h2>My Skills</h2>
+                <div class="line"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fab fa-html5"></i>
+                    <h4>HTML5</h4>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-css3-alt"></i>
+                    <h4>CSS3</h4>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js"></i>
+                    <h4>JavaScript</h4>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h4>App Development</h4>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-code"></i>
+                    <h4>Web Development</h4>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-server"></i>
+                    <h4>Backend Logic</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="courses" class="courses">
+        <div class="section-title">
+            <h2>Developer Courses</h2>
+            <div class="line"></div>
+        </div>
+        <div class="courses-grid">
+            <div class="course-card">
+                <i class="fab fa-html5"></i>
+                <h3>Web Development</h3>
+                <p>Master the art of building websites. Learn HTML, CSS, and JavaScript from scratch to advanced level.</p>
+                <a href="#contact" class="course-link">Enroll Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="course-card">
+                <i class="fas fa-mobile-screen-button"></i>
+                <h3>App Development</h3>
+                <p>Learn how to build cross-platform mobile applications for iOS and Android using modern frameworks.</p>
+                <a href="#contact" class="course-link">Enroll Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="course-card">
+                <i class="fas fa-layer-group"></i>
+                <h3>Full Stack Mastery</h3>
+                <p>A comprehensive course covering frontend, backend, and database management for complete web solutions.</p>
+                <a href="#contact" class="course-link">Enroll Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+    <section id="contact">
+        <div class="contact-container">
+            <div class="section-title">
+                <h2>Get In Touch</h2>
+                <div class="line"></div>
+                <p style="margin-top: 1rem; color: #64748b;">Ready to start a project or join a course? Contact me directly.</p>
+            </div>
+
+            <div class="contact-cards">
+                <a href="https://wa.me/923341275141" target="_blank" class="contact-box whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                    <h4>WhatsApp</h4>
+                    <span>+92 334 1275141</span>
+                </a>
+                <a href="https://www.linkedin.com/in/nabeel-baloch-4538ba3a8" target="_blank" class="contact-box linkedin">
+                    <i class="fab fa-linkedin"></i>
+                    <h4>LinkedIn</h4>
+                    <span>View Profile</span>
+                </a>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2026 <strong>Nabeel Baloch</strong>. All Rights Reserved.</p>
+        <p style="font-size: 0.8rem; margin-top: 0.5rem;">Created by Nabeel Baloch</p>
+    </footer>
+    <script>
+
+        const mobileMenuBtn = document.getElementById('mobile-menu');
+        const navLinks = document.querySelector('.nav-links');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        document.querySelectorAll('.skill-card, .course-card, .contact-box').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'all 0.6s ease-out';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
